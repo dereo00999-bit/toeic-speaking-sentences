@@ -150,7 +150,9 @@ function fillPending(){
 
 // ---------- 플레이어 ----------
 let player=null,ready=false,stopAt=null;
+let made=false;
 window.onYouTubeIframeAPIReady=async()=>{
+  if(made)return;made=true;
   // 영상 없이 플레이어를 만들면 오류(2)로 멈추므로, 첫 방문 때는 목록을 먼저 받아 1순위 영상을 정함
   if(!curVid){await loadFeed();const f=feed.find(v=>!isDone(v.id))||feed[0];if(f){curVid=f.id;ls.set('ts.cur',curVid)}}
   player=new YT.Player('player',{...(curVid?{videoId:curVid}:{}),playerVars:{playsinline:1,rel:0,cc_load_policy:0,iv_load_policy:3},
@@ -158,6 +160,7 @@ window.onYouTubeIframeAPIReady=async()=>{
       onStateChange:e=>{if(e.data===0&&curVid){S.done[curVid]={v:1,u:Date.now()};changed();renderQ();const n=next();if(n&&confirm('다 봤어요! 다음 영상으로 갈까요?\n'+short(n.title)))load(n.id,0)}},
       onError:e=>toast('재생 오류('+e.data+')')}});
 };
+if(window.YT&&YT.Player)window.onYouTubeIframeAPIReady(); // 유튜브 스크립트가 캐시에서 먼저 끝나 신호를 놓친 경우
 function load(id,t){
   const same=id===curVid;curVid=id;ls.set('ts.cur',id);
   if(!ready)return;
