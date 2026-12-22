@@ -1,0 +1,21 @@
+name: update-feed
+on:
+  schedule:
+    - cron: "17 * * * *"   # 매시간: 채널 새 영상 확인
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  feed:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python scripts/feed.py --no-scrape
+      - run: |
+          if ! git diff --quiet docs/feed.json; then
+            git config user.name "feed-bot"
+            git config user.email "feed-bot@users.noreply.github.com"
+            git add docs/feed.json
+            git commit -m "새 영상 목록 갱신"
+            git push
+          fi
