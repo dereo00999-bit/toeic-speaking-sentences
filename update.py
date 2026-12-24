@@ -50,7 +50,7 @@ def push_feed():
 
 
 def main():
-    import feed, indexer
+    import feed, fix, indexer
     mx = int(sys.argv[sys.argv.index("--max") + 1]) if "--max" in sys.argv else 999
     videos = feed.update(scrape=True)
     push_feed()
@@ -61,7 +61,7 @@ def main():
     for i, v in enumerate(todo, 1):
         print("[%d/%d] %s" % (i, len(todo), v["title"][:50]))
         try:
-            cards = indexer.index_video(v["id"])
+            cards = fix.apply(indexer.index_video(v["id"]))
             upload(gid, "idx_%s.json" % v["id"], cards)
         except Exception as ex:
             print("  실패:", str(ex)[:200])

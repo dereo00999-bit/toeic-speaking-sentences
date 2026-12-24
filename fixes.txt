@@ -1,0 +1,157 @@
+A boat is floating on water. | A boat is floating on the water.
+A building is under work. | A building is under construction.
+A cat is looking out window. | A cat is looking out the window.
+A chef is cooking in kitchen. | A chef is cooking in the kitchen.
+A child is reading by window. | A child is reading by the window.
+A cleaner is washing. | A cleaner is washing the floor. | 청소부가 바닥을 닦고 있어요.
+A cleaner is wiping. | A cleaner is wiping the table. | 청소부가 테이블을 닦고 있어요.
+A clerk is organizing. | A clerk is organizing some items. | 점원이 물건을 정리하고 있어요.
+A couple is sitting on bench. | A couple is sitting on a bench.
+A couple is walking in park. | A couple is walking in the park.
+A dog plays on grass. | A dog is playing on the grass.
+A family is eating in cafe. | A family is eating in a cafe.
+A man has crossed arms. | A man has his arms crossed.
+A man is reading news. | A man is reading the news.
+A person is waving hand. | A person is waving their hand.
+A ship is docked at port. | A ship is docked at the port.
+A student is looking at phone. | A student is looking at a phone.
+A student is sitting under tree. | A student is sitting under a tree.
+A vendor is selling fruits. | A vendor is selling fruit.
+A view is seen through window. | A view can be seen through the window.
+An elderly is on a bench. | An elderly person is sitting on a bench.
+An employee is checking. | An employee is checking some documents. | 직원이 서류를 확인하고 있어요.
+An employee is filing. | An employee is filing some documents. | 직원이 서류를 정리해 넣고 있어요.
+An employee is filling forms. | An employee is filling out forms.
+An employee is guiding. | An employee is guiding a customer. | 직원이 손님을 안내하고 있어요.
+An employee is looking. | An employee is looking at a screen. | 직원이 화면을 보고 있어요.
+An employee is organizing. | An employee is organizing some files. | 직원이 파일을 정리하고 있어요.
+Art inspires people to. | Art inspires people.
+Balanced diet maintains good health. | A balanced diet helps maintain good health.
+Cancellations must be made 24 hours. | Cancellations must be made 24 hours in advance.
+Caring for elderly deserves attention. | Caring for the elderly deserves attention.
+Cars are parked in front of. | Cars are parked in front.
+Changes can be made up to 24 hours before. | Changes can be made up to 24 hours in advance.
+Check-in begins from 2 pm. | Check-in begins at 2 PM.
+Check-in time begins at 2 PM. | Check-in begins at 2 PM.
+Children are playing at beach. | Children are playing at the beach.
+Choosing a career requires. | Choosing a career requires careful thought. | 직업 선택은 신중한 생각을 필요로 합니다.
+Choosing careers needs passion. | Choosing a career takes passion.
+Customers prefer online shopping to in-store. | Customers prefer online shopping to in-store shopping.
+Different generations have. | Different generations have different values. | 세대마다 가치관이 다릅니다.
+Digital literacy becomes essential. | Digital literacy is becoming essential.
+Digital literacy becomes increasingly vital. | Digital literacy is becoming increasingly vital.
+Economic growth should not come at the expense of environment. | Economic growth should not come at the expense of the environment.
+Economic growth should not compromise environment. | Economic growth should not harm the environment.
+Employees get fifteen days off yearly. | Employees get fifteen days off a year.
+Financial literacy helps succesS. | Financial literacy helps you succeed.
+Flexible hours improve work-life. | Flexible hours improve work-life balance.
+Flight 203 has been delayed by 30 min. | Flight 203 has been delayed by 30 minutes.
+Food is placed on table. | Food is placed on the table.
+Free shipping is available on orders. | Free shipping is available on all orders. | 모든 주문에 무료 배송이 가능합니다.
+From my perspective, remote work improves balance. | From my perspective, remote work improves work-life balance. | 제 관점에서 재택근무는 일과 삶의 균형을 개선합니다.
+Hard work leads to achievements. | Hard work leads to achievement.
+He is holding coffee. | He is holding a cup of coffee.
+I can see outside the window. | I can see outside through the window.
+I can see scenery through. | I can see the scenery through the window.
+I find exercise reduces stress. | I find that exercise reduces stress.
+I find group studying most effective. | I find group study the most effective.
+I prefer learning by practice. | I prefer learning through practice.
+In my opinion, education needs. | In my opinion, education needs reform. | 제 의견으로는, 교육은 개혁이 필요합니다.
+Mobile users comprise sixty percent. | Mobile users make up sixty percent.
+New members receive a 20% discount on first orders. | New members receive a 20% discount on their first orders.
+Online learning provides flexible opportunities. | Online learning provides flexibility. | 온라인 학습은 유연성을 제공합니다.
+Our product costs 20% less than competitors. | Our product costs 20% less than competing products.
+Marketing has twenty-five staff. | Marketing has twenty-five staff members.
+Patients are in hospital lobby. | Patients are in the hospital lobby.
+People are climbing up stairs. | People are climbing the stairs.
+People are climbing stairs. | People are climbing the stairs.
+People are crossing street. | People are crossing the street.
+People are eating in restaurant. | People are eating in a restaurant.
+People are going up stairs. | People are going up the stairs.
+People are standing in front of. | People are standing in front.
+People are waiting for bus. | People are waiting for a bus.
+People are walking on street. | People are walking on the street.
+People are working in office. | People are working in an office.
+People swim at a beach. | People are swimming at a beach.
+Practice makes perfect skills. | Practice makes perfect. | 연습하면 완벽해집니다.
+Privacy matters in digital age. | Privacy matters in the digital age.
+Privacy protection matters in digital age. | Privacy protection matters in the digital age.
+Public transportation reduces. | Public transportation reduces traffic. | 대중교통은 교통량을 줄여줍니다.
+Remote work improves life balance. | Remote work improves work-life balance. | 재택근무는 일과 삶의 균형을 향상시킵니다.
+Sales typically increase during summer months. | Sales typically increase during the summer months.
+Several buildings are standing. | There are several buildings.
+Sharing economy saves resources. | The sharing economy saves resources.
+Shops are lined along road. | Shops line the road.
+Sports teach valuable teamwork. | Sports teach valuable teamwork skills.
+Students are listening to class. | Students are listening in class.
+Students are sitting under tree. | Students are sitting under a tree.
+Students can register for the course until September 15th online. | Students can register for the course online until September 15th.
+The annual revenue increased by 15 percent. | Annual revenue increased by 15 percent.
+The driver is operating. | The driver is driving a bus. | 운전기사가 버스를 운전하고 있어요.
+The eastern region had highest sales. | The eastern region had the highest sales.
+The highest number of tourists visit in summer. | The most tourists visit in summer.
+The highest performing store is in the downtown area. | The highest-performing store is in the downtown area.
+The ideal place to live. | The ideal place to live is a quiet town. | 살기에 이상적인 곳은 조용한 동네입니다.
+The lecture ends at four thirty pm. | The lecture ends at four thirty p.m.
+The meeting has been moved to. | The meeting has been moved to Friday. | 회의가 금요일로 옮겨졌습니다.
+The most important aspect is. | The most important aspect is safety. | 가장 중요한 측면은 안전입니다.
+The new model has fifteen percent better battery. | The new model's battery lasts fifteen percent longer. | 새 모델의 배터리는 15% 더 오래갑니다.
+The price of Product A is higher than Product B. | The price of Product A is higher than that of Product B.
+The sales have increased by 25 percent. | Sales have increased by 25 percent.
+The sales increased by 15 percent last quarter. | Sales increased by 15 percent last quarter.
+The sales increased by 15%. | Sales increased by 15%.
+The sales increased by 20%. | Sales increased by 20%.
+The sales target was achieved at 105%. | We reached 105% of our sales target. | 우리는 영업 목표의 105%를 달성했습니다.
+There are a coffee and a laptop. | There is a cup of coffee and a laptop.
+There are buildings standing. | There are some buildings.
+There are cars in front of. | There are cars in front.
+There are foods on table. | There is food on the table.
+There are foods on the table. | There is food on the table.
+There is a laptop on desk. | There is a laptop on the desk.
+They are building. | They are constructing a building.
+They are constructing. | They are doing construction work.
+They are looking at screen. | They are looking at a screen.
+They are selling fruits. | They are selling fruit.
+They are standing in front of. | They are standing in front.
+This product costs less than the competitors. | This product costs less than competing products.
+Tickets for the Saturday show are already 75% sold out. | Tickets for the Saturday show are already 75% sold.
+Tourists are looking at sea. | Tourists are looking at the sea.
+Trees are in front of it. | There are trees in front of the building. | 건물 앞에 나무들이 있어요.
+Twenty staff attended the training. | Twenty staff members attended the training.
+Two people are sitting next to each. | Two people are sitting next to each other.
+Two people are talking by window. | Two people are talking by the window.
+Viewers are watching show. | Viewers are watching a show.
+Visitors declined by 15% last month. | The number of visitors declined by 15% last month.
+Visitors decreased significantly. | The number of visitors decreased significantly.
+Visitors increased by 20% compared to last year. | The number of visitors increased by 20% compared to last year.
+We must prevent animal species extinction. | We must prevent the extinction of animal species.
+We should buy less products. | We should buy fewer products.
+Workers are building house. | Workers are building a house.
+Workers are building. | Workers are constructing a building.
+Working environment affects job satisfaction. | The working environment affects job satisfaction.
+Working remotely improves balance. | Working remotely improves work-life balance. | 원격근무는 일과 삶의 균형을 향상시킵니다.
+You can reserve the room in advance online. | You can reserve the room online in advance.
+!Flight 302 arrives at Terminal | Flight 302 arrives at Terminal B.
+!For inquiries, please call 555- | For inquiries, please call 555-0123.
+!For inquiries, please call 555– | For inquiries, please call 555-0123.
+!Sixty percent prefer option | Sixty percent prefer option A.
+!The standard package costs | The standard package costs $29.99.
+!The total cost amounts to | The total cost amounts to $500.
+!The train arrives at platform | The train arrives at platform 3.
+!Working hours are from 9 to | Working hours are from 9 to 5.
+!Each country has unique | Reading expands knowledge effectively.
+!In my opinion, we should | Eating a balanced diet leads to better health outcomes.
+!The most important aspect | Remote work improves work-life balance. | 재택근무는 일과 삶의 균형을 향상시킵니다.
+!hey are walkino | A person is looking outside.
+!ccording to the schedule, the | Books must be returned within two weeks.
+!180 mg/dL입니다. | The chart indicates your cholesterol level is 180 mg/dL. | 차트에 따르면 귀하의 콜레스테롤 수치는 180 mg/dL입니다.
+!180 mg/dL입니다. The chart indicates your cholesterol level is 180 mg/dL. | The chart indicates your cholesterol level is 180 mg/dL. | 차트에 따르면 귀하의 콜레스테롤 수치는 180 mg/dL입니다.
+!He is sittinq on a bench. | He is sitting on a bench.
+!Open oftices promote collaboration. | Open offices promote collaboration.
+!Flight KEoo7 arrives at terminal two. | Flight KE007 arrives at terminal two.
+!Flight KEOO7 arrives at terminal two. | Flight KE007 arrives at terminal two.
+!The chart shows that 4o% c students earned an A grade. | The chart shows that 40% of students earned an A grade.
+!The forecast predicts rain with temperatures around 15'C. | The forecast predicts rain with temperatures around 15°C.
+!The graph shows our yearly expenses | The graph shows our yearly expenses.
+!The tax rate will change om 15% to 18% next yea | The tax rate will change from 15% to 18% next year.
+!he hospital is located two blocks from the station. | The hospital is located two blocks from the station.

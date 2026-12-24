@@ -29,6 +29,7 @@ main{display:grid;grid-template-columns:minmax(0,1fr);gap:0}
 #live{background:#111;color:#eee;border-radius:12px;padding:12px 14px;min-height:72px}
 #live .en{color:var(--yel);font-weight:700;font-size:18px;line-height:1.35}
 #live .ko{margin-top:4px}
+#live .fx{font-size:13px;opacity:.75;margin-top:2px}
 #live .dim{color:#888;font-size:14px}
 .ctrl{display:flex;gap:8px;flex-wrap:wrap;align-items:center;font-size:14px;color:var(--mute)}
 .ctrl select{font:inherit;padding:6px;border-radius:8px;border:1px solid var(--line)}
@@ -137,8 +138,15 @@ function lookup(vid,t){ // 저장 버튼을 누른 시각 → 어떤 문장인�
   let p=null;for(const x of c){if(x.e<=t)p=x;else break}
   return p&&t-p.e<5?p:null;
 }
+const alnum=t=>String(t||'').toLowerCase().replace(/[^a-z0-9]/g,'');
 function fillPending(){
   let n=0;
+  // 이미 저장한 문장도 고친 문장으로 바꿈 (직접 손댄 글은 원문과 달라서 그대로 둠)
+  for(const it of Object.values(S.items)){
+    if(it.del||it.s==null||!idx[it.vid])continue;
+    const c=cards(it.vid).find(x=>x.o&&alnum(x.o)===alnum(it.en)&&Math.abs(x.s-it.s)<1);
+    if(c){it.en=c.en;it.ko=c.ko;it.u=Date.now();n++}
+  }
   for(const it of Object.values(S.items)){
     if(it.del||!it.pending||!idx[it.vid])continue;
     const c=lookup(it.vid,it.at);
@@ -191,7 +199,7 @@ setInterval(()=>{
   const c=at(curVid,t),L=$('live');
   const k=c?c.en:(idx[curVid]?'-':'none');
   if(L.dataset.k===k)return;L.dataset.k=k;
-  L.innerHTML=c?`<div class="en">${esc(c.en)}</div><div class="ko">${esc(c.ko)}</div>`:
+  L.innerHTML=c?`<div class="en">${esc(c.en)}</div><div class="ko">${esc(c.ko)}</div>${c.o?`<div class="fx">어색해서 고친 문장이에요. 영상 원문: ${esc(c.o)}</div>`:''}`:
     idx[curVid]?'<span class="dim">(지금은 문장이 없는 장면이에요)</span>':'<span class="dim">이 영상은 문장 준비 중이에요. 그래도 ⭐ 저장하면 준비되는 대로 자동으로 채워져요.</span>';
 },250);
 
@@ -296,15 +304,15 @@ async function pull(full){
   if(r.status===304)return;
   if(r.status===404){gistId='';ls.set('ts.gist','');throw new Error('저장소를 다시 찾는 중')}
   if(!r.ok)throw new Error('GitHub 응답 '+r.status);
-  etag=r.headers.get('ETag');const g=await r.json();let gotIdx=false;
+  etag=r.headers.get('ETag');const g=await r.json();
   for(const [name,f] of Object.entries(g.files)){
     let txt=f.content;
     if(f.truncated)txt=await (await fetch(f.raw_url,{cache:'no-store'})).text();
     if(name==='data.json'){if(merge(JSON.parse(txt||'{}')))dirty=true}
-    else if(name.startsWith('idx_')){const v=name.slice(4,-5);if(!idx[v]){gotIdx=true}idx[v]=JSON.parse(txt)}
+    else if(name.startsWith('idx_')){const v=name.slice(4,-5);idx[v]=JSON.parse(txt)}
   }
   ls.set('ts.state',S);ls.set('ts.idx',idx);
-  renderSaved();renderQ();if(gotIdx)fillPending();
+  renderSaved();renderQ();fillPending();
 }
 async function findGist(){
   if(gistId)return;
